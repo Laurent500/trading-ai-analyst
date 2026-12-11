@@ -211,8 +211,10 @@ manuellement (**Actions → Build Android APK → Run workflow**).
 2. Ouvrir l'onglet **Actions**, lancer le workflow.
 3. Télécharger l'artefact `TradingAIAnalyst-debug` (contient l'APK).
 
-L'APK est un **debug APK** : installation directe, sans Play Store. Pour publier, créez un keystore
-et un build release (voir Buildozer).
+L'APK est un **debug APK** : installation directe, sans Play Store. Il cible l'architecture
+**arm64-v8a** (téléphones Android 64 bits récents). Pour ajouter les anciens appareils 32 bits,
+modifiez `android.archs` dans `buildozer.spec` en `arm64-v8a, armeabi-v7a` (build plus long).
+Pour publier, créez un keystore et un build release (voir Buildozer).
 
 ### Option B — Buildozer local (Linux ou WSL2)
 
