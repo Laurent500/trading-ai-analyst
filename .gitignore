@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Kivy / Buildozer
+.buildozer/
+bin/
+.gradle/
+
+# Local data
+*.db
+*.db-wal
+*.db-shm
+.env
+.secrets/
+data/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
